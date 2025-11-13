@@ -1,0 +1,5 @@
+Steps to build and run (summary):
+1. javac -d out src/model/Transaction.java src/core/ExpenseManager.java src/console/ExpenseTrackerConsole.java src/gui/ExpenseTrackerGUI.java
+2. java -cp out console.ExpenseTrackerConsole
+3. java -cp out gui.ExpenseTrackerGUI
+Note: Ensure Java (JDK) is installed (version 8+).
